@@ -2,6 +2,29 @@
 
 muse.ai 全自动注册 + 邀请码兑换工具。纯 HTTP 实现，不依赖浏览器。
 
+## Table of contents
+
+- [为什么接 chat-tempmail.com](#为什么接-chat-tempmailcom)
+- [快速开始](#快速开始)
+- [目录结构](#目录结构)
+- [全自动流程](#全自动流程)
+- [验证码提取规则](#验证码提取规则)
+- [Webhook 秒级收码（可选）](#webhook-秒级收码可选)
+- [几个容易踩的坑（muse.ai 协议）](#几个容易踩的坑museai-协议)
+- [1. `confirm-otp` 必须带 `supports_muse_link_transparency: true`](#1-confirm-otp-必须带-supportsmuselinktransparency-true)
+- [2. `register-completion` 的姓名字段语义](#2-register-completion-的姓名字段语义)
+- [3. `restart` 的 body 不是空对象](#3-restart-的-body-不是空对象)
+- [4. `accept-tos` 是会话激活开关](#4-accept-tos-是会话激活开关)
+- [5. `vm/wake` 缺失会让兑换误报](#5-vmwake-缺失会让兑换误报)
+- [6. 兑换失败原因的含义](#6-兑换失败原因的含义)
+- [Cookie](#cookie)
+- [埋点说明](#埋点说明)
+- [说明](#说明)
+
+---
+
+muse.ai 全自动注册 + 邀请码兑换工具。纯 HTTP 实现，不依赖浏览器。
+
 **邮箱能力由 [chat-tempmail.com](https://chat-tempmail.com) 提供** —— 临时邮箱自动生成、验证码邮件自动收取，全程无需人工干预。
 
 ## 为什么接 chat-tempmail.com
@@ -152,3 +175,11 @@ re.search(r'vmId[\\"]*:[\\"]*([0-9a-fA-F-]{36})', html)
 ## 说明
 
 本项目用于协议研究与学习。实际使用时请遵守目标站点与 chat-tempmail.com 的服务条款及当地法律法规。
+
+## Contributing
+
+Open an issue before a large change.
+
+## License
+
+`MIT` — see [LICENSE](LICENSE), which is the original licence and has not been modified.
